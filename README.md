@@ -666,5 +666,16 @@ Registro y Retroalimentación
 ---
 
 ## 👤 Autor
-* **Desarrollador / Estudiante:** Datian — Nodo Digital
-* **Organización:** Rueda Libre / Rueda Nocturna
+* **Desarrollador / Estudiante:** Thianxh 
+
+## Modulo de Javascript
+
+### JavaScript en Rueda Libre
+
+**Que hay de nuevo ?**
+Se ha agregado un nuevo archivo y directorio ./js/main.js, el cual en este momento nos muestra una simulacion de una tarifa de ejemplo, tanto en texto plano (usando template literals) y como tabla con console.table
+
+![Evidencia de la nueva Funcionalidad](./img/evidencia.png)
+
+![Evidencia de que la respuesta es la correcta | esperada 200 para main.js, obtenida 200 para main.js](./img/evidencia-network.png)
+

@@ -596,4 +596,9 @@ Registro y Retroalimentación
       En vista movil (grid-cols-1) se despliega en una sola columna vertical limpia y sin desbordamientos horizontales de scroll
       Las clases dark: garantizan la legibilidad y coherencia visual en modo oscuro utilizando la paleta corporativa de Rueda Libre
 
-    
+-- JavaScript 
+
+- Dia 01
+
+La evidencia de javascript en la bitacora comienza apartir del titulo 'Modulo JS'
+
