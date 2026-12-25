@@ -673,9 +673,27 @@ Registro y Retroalimentación
 ### JavaScript en Rueda Libre
 
 **Que hay de nuevo ?**
+`24-12-2026`
 Se ha agregado un nuevo archivo y directorio ./js/main.js, el cual en este momento nos muestra una simulacion de una tarifa de ejemplo, tanto en texto plano (usando template literals) y como tabla con console.table
 
 ![Evidencia de la nueva Funcionalidad](./img/evidencia.png)
 
 ![Evidencia de que la respuesta es la correcta | esperada 200 para main.js, obtenida 200 para main.js](./img/evidencia-network.png)
 
+### (+) Cambios: feature/rl-cotizador-condicionales
+
+**Que hay de nuevo ?**
+`25-12-2026`
+El archivo js/main.js se ha editado para crear un cotizador interatctivo con el usuario. Aplica promociones o descuentos segun aplica y muestra su respectivo mensaje en consola y en un alert.
+
+**Como se probo ?**
+Se inicio un localhost con livepreview y se comprobo la correcta funcionalidad del script. 
+
+Evidencia:
+
+![](./img/image.png)
+![](./img/image%20copy.png)
+
+Tambien se probo cuando se ingresaba un dato erroneo.
+
+![](./img/image%20copy%202.png)
